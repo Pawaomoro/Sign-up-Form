@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="form.css">
+    <script src="form.js"></script>
+    <title>SIGN UP FORM</title>
+</head>
+<body>
+    <div class="mainSection">
+        <div class="odinSection">
+            <div class="back"></div>
+            <div class="logo"><div class="odin">Odin</div></div>
+        </div>
+        <div class="formSection">
+            <div class="para">
+            <p class="text">This is not a real AI online service! You know you need something <br>like this in your life to help you 
+            realize your deepest dreams. <br>Sign up now to get started. <br><br><br>You know you want to</p>
+            </div>
+            <div class="form">
+                <h1>Lets Do this!</h1>
+                <form action="/my-form" method="POST">
+                    <div class="inputs">
+                        <div class="leftRow">
+                    <p>
+                        <label for="fname">FirstName</label>
+                        <input type="text" required placeholder="John" name="fname" id="UserName"><span></span>
+                    </p>
+                    <p>
+                        <label for="lname">LastName</label>
+                        <input type="text" required placeholder="Doe" name="lname" id="UserLastname"><span></span>
+                    </p>
+                    </div>
+                    <div class="rightRow">
+                    <p>
+                        <label for="email">Email</label>
+                        <input type="email" required placeholder="johndoe@example.com" name="email" id="UserEmail"><span></span>
+                    </p>
+                    <p>
+                        <label for="phone">PhoneNumber</label>
+                        <input type="tel" required name="phone" id="UserNumber" placeholder="+254708086077"><span></span>
+                    </p>
+                    </div>
+                    </div>
+                    </div>
+                    <div class="buttons">
+                    <button type="submit" id="submitBtn">Create Account</button>
+                    <div class="logIn">Already have an Account? <a href="#">Log in</a></div>
+                    </div>
+                </form>
+            
+                
+        </div>
+    </div>
+    
+</body>
+</html>
